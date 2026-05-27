@@ -749,9 +749,10 @@ body {
 /* Keeps desktop sizing and fonts; columns size to content so the grid scrolls horizontally instead of shrinking. */
 @media (max-width: 640px), (hover: none) and (pointer: coarse) and (max-height: 500px) {
   .flow-grid {
-    grid-template-columns: auto auto auto auto auto auto auto auto;
+    grid-template-columns: repeat(8, max-content);
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
+    max-width: 100%;
   }
   .flow-mobile-hint {
     display: none;
