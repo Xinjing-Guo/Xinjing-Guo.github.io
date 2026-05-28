@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>郭新敬 | 复旦大学</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Serif+SC:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ========== Header ========== -->
+    <header class="header">
+      <div class="header-bg"></div>
+      <div class="header-content">
+        <div class="header-text">
+          <h1 class="name">郭新敬 <span class="name-en">Xinjing Guo</span></h1>
+          <p class="title">博士研究生 &middot; 集成电路科学与工程</p>
+          <p class="affiliation">复旦大学，上海</p>
+          <div class="contact-row">
+            <a href="mailto:gxjtriumph@icloud.com"><i class="fas fa-envelope"></i> gxjtriumph@icloud.com</a>
+            <span class="sep">|</span>
+            <span><i class="fas fa-phone"></i> (+86) 152-0176-7931</span>
+            <span class="sep">|</span>
+            <span><i class="fas fa-map-marker-alt"></i> 上海</span>
+            <span class="sep">|</span>
+            <a href="https://www.researchgate.net/profile/Xinjing-Guo" target="_blank"
+              ><i class="fab fa-researchgate"></i> ResearchGate</a
+            >
+            <span class="sep">|</span>
+            <a href="index.html"><i class="fas fa-language"></i> EN</a>
+          </div>
+        </div>
+        <div class="header-photo">
+          <img src="photo.jpg" alt="郭新敬" />
+        </div>
+      </div>
+    </header>
+
+    <!-- ========== Navigation ========== -->
+    <nav class="nav">
+      <div class="nav-inner">
+        <a href="#research">研究方向</a>
+        <a href="#education">教育背景</a>
+        <a href="#achievements">研究成果</a>
+        <a href="#software">软件开发</a>
+        <a href="#publications">发表论文</a>
+        <a href="#awards">荣誉奖项</a>
+      </div>
+    </nav>
+
+    <main class="main">
+      <!-- ========== Research Overview ========== -->
+      <section id="research" class="section">
+        <h2><i class="fas fa-microscope"></i> 研究方向</h2>
+        <div class="research-overview">
+          <p class="overview-lead">
+            面向
+            <strong>Reliability-Aware DTCO</strong
+            >：开发基于物理的可靠性模型与仿真软件，从<em>原子级缺陷性质</em>出发，预测<em>器件可靠性</em>与<em>电路老化</em>问题。
+          </p>
+          <div class="two-paths">
+            <div class="path-card forward">
+              <div class="path-label">正向路径</div>
+              <p>
+                通过第一性原理计算（<strong>DFT</strong>、机器学习势函数、<strong>DASP</strong>、<strong>ILED</strong>）获取原子级缺陷性质，将其输入到
+                <strong>All-state Model</strong> 以及 <strong>RASP</strong>、<strong>HSPICE</strong>
+                仿真器中，预测器件可靠性与电路老化问题，涵盖 <strong>BTI</strong>、<strong>RTN</strong>
+                等典型可靠性现象。
+              </p>
+            </div>
+            <div class="path-card inverse">
+              <div class="path-label">反向路径</div>
+              <p>
+                对 <strong>eMSM</strong> 协议测得的电学数据进行反演，恢复底层的原子级缺陷参数；通过 support-vector /
+                <em>d<sub>S</sub></em> 唯一性判据保证提取结果是候选网格上的唯一非负解，从而打通仿真与实验的闭环。
+              </p>
+            </div>
+          </div>
+          <div class="flow-grid">
+            <!-- Row 1: Forward -->
+            <div class="flow-row-label forward-label fg-r1">Forward</div>
+            <div class="flow-node fg-r1">
+              <div class="flow-icon"><i class="fas fa-server"></i></div>
+              <div class="flow-text">第一性原理计算 / 机器学习<br /><small>DFT / MLIP / DASP / ILED</small></div>
+            </div>
+            <div class="flow-arrow fg-r1"><i class="fas fa-long-arrow-alt-right"></i></div>
+            <div class="flow-node fg-r1">
+              <div class="flow-icon"><i class="fas fa-atom"></i></div>
+              <div class="flow-text">原子级缺陷性质<br /><small>陷阱能级、载流子俘获/发射速率</small></div>
+            </div>
+            <!-- Row 2: Backward -->
+            <div class="flow-row-label backward-label fg-r2">Backward</div>
+            <div class="flow-node flow-node-inverse fg-r2">
+              <div class="flow-icon"><i class="fas fa-chart-line"></i></div>
+              <div class="flow-text">eMSM 实验<br /><small>电学测量</small></div>
+            </div>
+            <div class="flow-arrow fg-r2"><i class="fas fa-long-arrow-alt-right"></i></div>
+            <div class="flow-node flow-node-inverse fg-r2">
+              <div class="flow-icon"><i class="fas fa-search"></i></div>
+              <div class="flow-text">
+                缺陷参数提取<br /><small>SVD / Tikhonov / d<sub>S</sub> Criterion</small>
+              </div>
+            </div>
+            <!-- Shared: spans both rows -->
+            <div class="flow-arrow fg-span"><i class="fas fa-long-arrow-alt-right"></i></div>
+            <div class="flow-node fg-span">
+              <div class="flow-icon"><i class="fas fa-microchip"></i></div>
+              <div class="flow-text">TCAD 器件可靠性建模<br /><small>GlobalTCAD, Sentaurus TCAD</small></div>
+            </div>
+            <div class="flow-arrow fg-span"><i class="fas fa-long-arrow-alt-right"></i></div>
+            <div class="flow-node fg-span">
+              <div class="flow-icon"><i class="fas fa-project-diagram"></i></div>
+              <div class="flow-text">电路老化建模<br /><small>HSPICE + OMI Compact Model</small></div>
+            </div>
+            <div class="flow-mobile-hint"><i class="fas fa-arrow-up"></i> 汇入上方链路</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== Education ========== -->
+      <section id="education" class="section">
+        <h2><i class="fas fa-graduation-cap"></i> 教育背景</h2>
+        <div class="edu-list">
+          <div class="edu-item">
+            <div class="edu-icon edu-icon-img"><img src="logos/fudan.png" alt="复旦大学" /></div>
+            <div class="edu-body">
+              <div class="edu-degree">集成电路科学与工程，博士研究生</div>
+              <div class="edu-school">复旦大学</div>
+              <div class="edu-date">2022.09 &ndash; 至今</div>
+            </div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-icon edu-icon-img"><img src="logos/ecnu.png" alt="华东师范大学" /></div>
+            <div class="edu-body">
+              <div class="edu-degree">
+                物理学，理学学士 <span class="edu-badge">教育部基础学科拔尖学生培养计划</span>
+              </div>
+              <div class="edu-school">华东师范大学</div>
+              <div class="edu-date">2018.09 &ndash; 2022.06 &middot; <strong>专业排名第一</strong></div>
+            </div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-icon edu-icon-img"><img src="logos/sjtu.png" alt="上海交通大学" /></div>
+            <div class="edu-body">
+              <div class="edu-degree">数学与应用数学，辅修学位</div>
+              <div class="edu-school">上海交通大学</div>
+              <div class="edu-date">2020.09 &ndash; 2022.06</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== Research Achievements ========== -->
+      <section id="achievements" class="section">
+        <h2><i class="fas fa-flask"></i> 研究成果</h2>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2022 &ndash; 至今</div>
+            <div class="timeline-content">
+              <h3>原子级缺陷性质仿真</h3>
+              <div class="timeline-meta">1 篇论文 &middot; 1 项软件著作权 &middot; 2 套商业软件</div>
+              <ul>
+                <li>
+                  <strong>高通量缺陷计算：</strong>系统开展 SiO<sub>2</sub>、HfO<sub>2</sub>
+                  等栅介质中本征缺陷性质的第一性原理研究，并建立缺陷数据库。
+                </li>
+                <li>
+                  <strong>软件开发：</strong>主导开发 <strong>ILED</strong>（Intelligent Learning Engine of
+                  Defects），一套面向集成电路材料的自动化缺陷性质计算软件；同时参与 <strong>DASP</strong>（Defect &amp;
+                  Dopant Ab-Initio Simulation Package）核心模块的开发。
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2024 &ndash; 2025</div>
+            <div class="timeline-content">
+              <h3>机器学习加速缺陷性质计算</h3>
+              <div class="timeline-meta">1 篇论文</div>
+              <ul>
+                <li>
+                  <strong>ML 加速：</strong>采用机器学习原子间势（MLIPs）加速缺陷搜索，将计算成本降至 DFT 的
+                  <strong>7.36%</strong>，同时保持 <strong>96% 以上</strong>的精度。
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2023 &ndash; 至今</div>
+            <div class="timeline-content">
+              <h3>器件级可靠性仿真方法与软件</h3>
+              <div class="timeline-meta">3 篇论文 &middot; 1 项软件著作权 &middot; 1 套商业软件</div>
+              <ul>
+                <li>
+                  <strong>高通量计算：</strong>系统研究无定形 SiO<sub>2</sub> 中的氧空位缺陷，识别出 7
+                  种稳定构型，并发现其形成能分布范围较宽。
+                </li>
+                <li>
+                  <strong>模型创新：</strong>提出面向 Si/SiO<sub>2</sub> MOSFET 的可靠性模型
+                  <strong>"All-state Model"</strong>，是对早期 <strong>Two-state Model</strong> 与
+                  <strong>Four-state Model</strong> 的拓展。通过涵盖无定形栅介质中全部缺陷构型及其转移路径，修正了前作在
+                  BTI 退化预测中遗漏的关键问题。
+                  <span class="highlight">该模型正在被集成进国内主流 TCAD 仿真器中。</span>
+                </li>
+                <li>
+                  <strong>软件开发：</strong>主导开发
+                  <strong>RASP</strong>，一套多尺度可靠性仿真器，将原子级缺陷参数与器件级阈值电压偏移连接起来。
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2024 &ndash; 至今</div>
+            <div class="timeline-content">
+              <h3>基于电学测量的缺陷参数提取</h3>
+              <div class="timeline-meta">进行中</div>
+              <ul>
+                <li>
+                  将由 <strong>eMSM</strong>（extended Measure-Stress-Measure）协议测得的 BTI &Delta;V<sub>th</sub>
+                  退化数据建模为带非负约束的反问题，使用 <strong>SVD</strong>、<strong>Tikhonov 正则化</strong>与
+                  <strong>PLS</strong> 等方法提取 NMP 缺陷参数。
+                </li>
+                <li>
+                  基于 <strong>support-vector</strong> / <em>d<sub>S</sub></em>
+                  <strong>convex-hull-distance 判据</strong
+                  >，构建可计算的<strong>全局唯一性证书</strong>，严格证明所提取的缺陷参数是候选网格上的唯一非负解。
+                </li>
+                <li>
+                  <strong>产业合作：</strong>该方法同时覆盖 Si/SiO<sub>2</sub> MOSFET 与
+                  FinFET。正在与<strong>中国汽车工程研究院（CAERI）</strong>展开合作，将其应用于大功率汽车芯片的可靠性测试数据，提取出缺陷参数后输入到器件级仿真中。
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2024 &ndash; 至今</div>
+            <div class="timeline-content">
+              <h3>电路级老化紧凑模型开发</h3>
+              <div class="timeline-meta">进行中</div>
+              <ul>
+                <li><strong>模型创新：</strong>正在基于 "All-state Model" 开发 MOSFET 与 FinFET 的电路级老化模型。</li>
+                <li>
+                  <strong>原子到电路仿真：</strong>将自研的缺陷参数提取方法与 HSPICE
+                  相结合，构建从原子级缺陷到电路老化的完整仿真链条。
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== Software ========== -->
+      <section id="software" class="section">
+        <h2><i class="fas fa-code"></i> 软件开发</h2>
+        <div class="software-grid">
+          <div class="software-card">
+            <div class="software-header">
+              <h3>RASP</h3>
+              <span class="software-role">核心开发者</span>
+              <span class="software-date">2024 &ndash; 至今</span>
+            </div>
+            <p class="software-full">Reliability Ab initio Simulation Package</p>
+            <p>
+              基于 All-state Model 的可靠性仿真软件包，将第一性原理缺陷参数与器件级 &Delta;V<sub>th</sub>
+              预测在多尺度上连接起来。
+            </p>
+            <a href="https://xinjing-guo.github.io/RASP/" target="_blank" class="software-link"
+              ><i class="fas fa-globe"></i> 文档与用户手册</a
+            >
+          </div>
+          <div class="software-card">
+            <div class="software-header">
+              <h3>ILED</h3>
+              <span class="software-role">核心开发者</span>
+              <span class="software-date">2023 &ndash; 至今</span>
+            </div>
+            <p class="software-full">Intelligent Learning Engine of Defects</p>
+            <p>
+              面向集成电路材料缺陷性质计算的自动化软件包（已申请软件著作权）。支持机器学习原子间势、机器学习哈密顿量等方法，加速原子尺度的缺陷性质计算。
+            </p>
+          </div>
+          <div class="software-card">
+            <div class="software-header">
+              <h3>DASP</h3>
+              <span class="software-role">贡献者</span>
+              <span class="software-date">2022 &ndash; 2023</span>
+            </div>
+            <p class="software-full">Defect &amp; Dopant Ab-Initio Simulation Package</p>
+            <p>
+              参与核心模块开发。目前已
+              <a
+                href="https://www.huaweicloud.com/zhishi/marketplace_product_186d1756-1ef3-4c9e-a683-24f5915c247e.html"
+                target="_blank"
+                style="color: var(--primary); font-weight: 500"
+                >商业化部署</a
+              >，拥有 150+ 学术与工业界用户，包括<strong>华为海思</strong>、<strong>宁德时代</strong>等。
+            </p>
+            <a href="https://hzwtech.com/files/software/dasp/EN/1.html" target="_blank" class="software-link"
+              ><i class="fas fa-globe"></i> 文档与用户手册</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== Publications ========== -->
+      <section id="publications" class="section">
+        <h2><i class="fas fa-book"></i> 代表性论文</h2>
+        <ol class="pub-list">
+          <li>
+            <span class="pub-authors"><u>Xinjing Guo</u>, Menglin Huang, Shiyou Chen.</span>
+            <span class="pub-title"
+              >"Si/SiO<sub>2</sub> MOSFET reliability physics: From four-state model to all-state model."</span
+            >
+            <span class="pub-venue"><strong>Physical Review Applied</strong> 24, 044040, 2025.</span>
+          </li>
+          <li>
+            <span class="pub-authors"><u>Xinjing Guo</u>, Menglin Huang, Shiyou Chen.</span>
+            <span class="pub-title"
+              >"RASP: Reliability ab initio simulation package of MOSFETs based on all-state model."</span
+            >
+            <span class="pub-venue"><strong>Microelectronics Reliability</strong>, 审稿中.</span>
+          </li>
+          <li>
+            <span class="pub-authors"><u>Xinjing Guo</u>, Menglin Huang, Shiyou Chen.</span>
+            <span class="pub-title">"An overlooked origin of NBTI in Si based MOSFETs."</span>
+            <span class="pub-venue"><strong>IEEE Electron Device Letters</strong>, 已投稿.</span>
+          </li>
+          <li>
+            <span class="pub-authors">Xinpeng Li*, <u>Xinjing Guo</u>*, et al.</span>
+            <span class="pub-title"
+              >"Machine learning interatomic potentials accelerate defect exploration in amorphous silica."</span
+            >
+            <span class="pub-venue"><strong>Physical Review Materials</strong>, 2025.</span>
+          </li>
+          <li>
+            <span class="pub-authors">Menglin Huang, ..., <u>Xinjing Guo</u>, et al.</span>
+            <span class="pub-title">"DASP: Defect and Dopant Ab-Initio Simulation Package."</span>
+            <span class="pub-venue"><strong>Journal of Semiconductors</strong> 43, 042101, 2022.</span>
+          </li>
+        </ol>
+      </section>
+
+      <!-- ========== Awards ========== -->
+      <section id="awards" class="section">
+        <h2><i class="fas fa-award"></i> 荣誉奖项</h2>
+        <div class="awards-grid">
+          <div class="award-item major">
+            <i class="fas fa-trophy"></i>
+            <div>
+              <strong>国家奖学金</strong>
+              <span>教育部</span>
+            </div>
+          </div>
+          <div class="award-item major">
+            <i class="fas fa-trophy"></i>
+            <div>
+              <strong>中科院"上光"奖学金</strong>
+              <span>中国科学院</span>
+            </div>
+          </div>
+          <div class="award-item major">
+            <i class="fas fa-trophy"></i>
+            <div>
+              <strong>"互联网+"大学生创新创业大赛 &mdash; 全国金奖</strong>
+              <span>第七届，2022 年</span>
+            </div>
+          </div>
+          <div class="award-item">
+            <i class="fas fa-medal"></i>
+            <div>
+              <strong>DB-SNUbiz 创业挑战赛 &mdash; 全球第二名</strong>
+              <span>首尔国立大学，2022 年</span>
+            </div>
+          </div>
+          <div class="award-item">
+            <i class="fas fa-medal"></i>
+            <div>
+              <strong>"挑战杯" &mdash; 全国铜奖</strong>
+              <span>第十三届</span>
+            </div>
+          </div>
+          <div class="award-item">
+            <i class="fas fa-medal"></i>
+            <div>
+              <strong>中国国际大学生创新大赛 &mdash; 银奖</strong>
+              <span>上海赛区，2025 年</span>
+            </div>
+          </div>
+          <div class="award-item">
+            <i class="fas fa-medal"></i>
+            <div>
+              <strong>复旦"卓越杯" &mdash; 一等奖</strong>
+              <span>2025 年</span>
+            </div>
+          </div>
+          <div class="award-item">
+            <i class="fas fa-medal"></i>
+            <div>
+              <strong>华东师范大学年度创新人物</strong>
+              <span>2021 年</span>
+            </div>
+          </div>
+          <div class="award-item">
+            <i class="fas fa-medal"></i>
+            <div>
+              <strong>美国大学生数学建模竞赛 H 奖（MCM/ICM Honorable Mention）</strong>
+              <span>COMAP，2020 年</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2025 郭新敬 &middot; 复旦大学 &middot; 最近更新 2026 年 4 月</p>
+    </footer>
+  </body>
+</html>
