@@ -4,6 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>郭新敬 | 复旦大学</title>
+    <link rel="canonical" href="https://xinjing-guo.cn/zh.html" />
+    <link rel="alternate" hreflang="en" href="https://xinjing-guo.cn/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://xinjing-guo.cn/zh.html" />
+    <link rel="alternate" hreflang="x-default" href="https://xinjing-guo.cn/" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Serif+SC:wght@400;600;700&display=swap"
@@ -11,13 +15,15 @@
     />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
     <link rel="stylesheet" href="style.css" />
+    <script src="new-year.js" defer></script>
   </head>
   <body>
     <!-- ========== Header ========== -->
     <header class="header">
-      <div class="header-bg"></div>
+      <div class="header-bg" aria-hidden="true"></div>
       <div class="header-content">
         <div class="header-text">
+          <p class="new-year" hidden><span></span> 新年快乐</p>
           <h1 class="name">郭新敬 <span class="name-en">Xinjing Guo</span></h1>
           <p class="title">集成电路科学与工程 &middot; 博士研究生</p>
           <p class="affiliation">复旦大学 &middot; 上海</p>
@@ -32,7 +38,7 @@
               ><i class="fab fa-researchgate"></i> ResearchGate</a
             >
             <span class="sep">|</span>
-            <a href="index.html"><i class="fas fa-language"></i> EN</a>
+            <a href="index.html" hreflang="en" lang="en"><i class="fas fa-language"></i> EN</a>
           </div>
         </div>
         <div class="header-photo">
@@ -48,7 +54,7 @@
         <a href="#education">教育背景</a>
         <a href="#achievements">研究成果</a>
         <a href="#software">软件开发</a>
-        <a href="#publications">发表论文</a>
+        <a href="#publications">代表性论文</a>
         <a href="#awards">荣誉奖项</a>
       </div>
     </nav>
@@ -284,7 +290,7 @@
               基于 All-state Model 的可靠性仿真软件包，跨尺度地将第一性原理缺陷参数映射到器件级 &Delta;V<sub>th</sub>
               预测。
             </p>
-            <a href="https://xinjing-guo.github.io/RASP/" target="_blank" class="software-link"
+            <a href="https://xinjing-guo.cn/RASP/" target="_blank" rel="noopener noreferrer" class="software-link"
               ><i class="fas fa-globe"></i> 文档与用户手册</a
             >
           </div>
@@ -327,35 +333,46 @@
         <h2><i class="fas fa-book"></i> 代表性论文</h2>
         <ol class="pub-list">
           <li>
-            <span class="pub-authors"><u>Xinjing Guo</u>, Menglin Huang, Shiyou Chen.</span>
-            <span class="pub-title"
-              >"Si/SiO<sub>2</sub> MOSFET reliability physics: From four-state model to all-state model."</span
-            >
-            <span class="pub-venue"><strong>Physical Review Applied</strong> 24, 044040, 2025.</span>
+            <span class="pub-title" lang="en">RASP: Reliability ab initio simulation package of MOSFETs based on all-state model</span>
+            <span class="pub-authors"><u>Xinjing Guo</u>, Menglin Huang, Shiyou Chen</span>
+            <span class="pub-venue"><strong>Microelectronics Reliability</strong> <span class="pub-citation">187, 116340 (2026)</span></span>
+            <span class="pub-links">
+              <a href="https://doi.org/10.1016/j.microrel.2026.116340" target="_blank" rel="noopener noreferrer">DOI 10.1016/j.microrel.2026.116340</a>
+              <a href="https://arxiv.org/abs/2603.12042" target="_blank" rel="noopener noreferrer">arXiv 2603.12042</a>
+            </span>
           </li>
           <li>
-            <span class="pub-authors"><u>Xinjing Guo</u>, Menglin Huang, Shiyou Chen.</span>
-            <span class="pub-title"
-              >"RASP: Reliability ab initio simulation package of MOSFETs based on all-state model."</span
-            >
-            <span class="pub-venue"><strong>Microelectronics Reliability</strong> 187, 116340 (2026). <a href="https://doi.org/10.1016/j.microrel.2026.116340" target="_blank" rel="noopener noreferrer">DOI</a> · <a href="https://arxiv.org/abs/2603.12042" target="_blank" rel="noopener noreferrer">arXiv</a></span>
+            <span class="pub-title" lang="en">Machine learning interatomic potentials accelerate defect exploration in amorphous silica</span>
+            <span class="pub-authors">Xinpeng Li<sup>*</sup>, <u>Xinjing Guo</u><sup>*</sup>, Menglin Huang, Xin-Gao Gong, Shiyou Chen</span> <span class="pub-note">* 共同第一作者</span>
+            <span class="pub-venue"><strong>Physical Review Materials</strong> <span class="pub-citation">10(1), 015003 (2026)</span></span>
+            <span class="pub-links">
+              <a href="https://doi.org/10.1103/597x-tzfd" target="_blank" rel="noopener noreferrer">DOI 10.1103/597x-tzfd</a>
+            </span>
           </li>
           <li>
-            <span class="pub-authors"><u>Xinjing Guo</u>, Menglin Huang, Shiyou Chen.</span>
-            <span class="pub-title">"An overlooked origin of NBTI in Si based MOSFETs."</span>
-            <span class="pub-venue"><strong>IEEE Electron Device Letters</strong>, 已投稿.</span>
+            <span class="pub-title" lang="en">Si/SiO<sub>2</sub> MOSFET reliability physics: From four-state model to all-state model</span>
+            <span class="pub-authors"><u>Xinjing Guo</u>, Menglin Huang, Shiyou Chen</span>
+            <span class="pub-venue"><strong>Physical Review Applied</strong> <span class="pub-citation">24(4), 044040 (2025)</span></span>
+            <span class="pub-links">
+              <a href="https://doi.org/10.1103/4916-smn3" target="_blank" rel="noopener noreferrer">DOI 10.1103/4916-smn3</a>
+              <a href="https://arxiv.org/abs/2411.04823" target="_blank" rel="noopener noreferrer">arXiv 2411.04823</a>
+            </span>
           </li>
           <li>
-            <span class="pub-authors">Xinpeng Li*, <u>Xinjing Guo</u>*, et al.</span>
-            <span class="pub-title"
-              >"Machine learning interatomic potentials accelerate defect exploration in amorphous silica."</span
-            >
-            <span class="pub-venue"><strong>Physical Review Materials</strong>, 2025.</span>
+            <span class="pub-title" lang="en">DASP: Defect and Dopant ab-initio Simulation Package</span>
+            <span class="pub-authors">Menglin Huang, Zhengneng Zheng, Zhenxing Dai, <u>Xinjing Guo</u>, Shanshan Wang, Lilai Jiang, Jinchen Wei, Shiyou Chen</span>
+            <span class="pub-venue"><strong>Journal of Semiconductors</strong> <span class="pub-citation">43(4), 042101 (2022)</span></span>
+            <span class="pub-links">
+              <a href="https://doi.org/10.1088/1674-4926/43/4/042101" target="_blank" rel="noopener noreferrer">DOI 10.1088/1674-4926/43/4/042101</a>
+              <a href="https://arxiv.org/abs/2201.02079" target="_blank" rel="noopener noreferrer">arXiv 2201.02079</a>
+            </span>
           </li>
-          <li>
-            <span class="pub-authors">Menglin Huang, ..., <u>Xinjing Guo</u>, et al.</span>
-            <span class="pub-title">"DASP: Defect and Dopant Ab-Initio Simulation Package."</span>
-            <span class="pub-venue"><strong>Journal of Semiconductors</strong> 43, 042101, 2022.</span>
+          <li class="submitted">
+            <span class="pub-title" lang="en">An overlooked origin of NBTI in Si based MOSFETs</span>
+            <span class="pub-authors"><u>Xinjing Guo</u>, Menglin Huang, Shiyou Chen</span>
+            <span class="pub-venue">
+              <span class="pub-status">已投稿</span> <strong>IEEE Electron Device Letters</strong>
+            </span>
           </li>
         </ol>
       </section>
@@ -432,7 +449,7 @@
     </main>
 
     <footer class="footer">
-      <p>&copy; 2025 郭新敬 &middot; 复旦大学 &middot; 最近更新 2026 年 4 月</p>
+      <p>&copy; 2025&ndash;2026 郭新敬 &middot; 复旦大学 &middot; 最近更新于 <time datetime="2026-12-30">2026 年 12 月 30 日</time></p>
     </footer>
   </body>
 </html>

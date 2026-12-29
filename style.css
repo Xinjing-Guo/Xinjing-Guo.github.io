@@ -139,6 +139,102 @@ body {
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
 }
 
+/* ---- New Year, Dec 26 – Jan 7 ---- */
+.header.is-new-year {
+  isolation: isolate;
+  background:
+    radial-gradient(ellipse at 80% 110%, #147677, transparent 65%),
+    linear-gradient(115deg, #102845, #153d57 65%, #114c5e);
+}
+
+.is-new-year .header-bg {
+  inset: 0 0 0 auto;
+  width: min(55%, 780px);
+  height: 100%;
+  background: radial-gradient(#8be3d65c 0.8px, transparent 1px) 0 0 / 18px 18px;
+  clip-path: none;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000);
+  mask-image: linear-gradient(90deg, transparent, #000);
+  z-index: -1;
+}
+
+.is-new-year .header-photo {
+  display: flex;
+  position: relative;
+  margin-top: 0;
+}
+
+.is-new-year .header-photo::before {
+  content: "";
+  position: absolute;
+  width: 640px;
+  height: 320px;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  background: url("new-year.svg") center / contain no-repeat;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.is-new-year .header-photo img {
+  border-color: #f6dfae;
+}
+
+.new-year {
+  font-size: 0.8rem;
+  letter-spacing: 0.14em;
+  color: #ffdc9b;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.new-year span::after {
+  content: "✦";
+  margin: 0 0.5rem 0 0.8rem;
+}
+
+.is-new-year .contact-row,
+.is-new-year .affiliation {
+  opacity: 1;
+}
+
+@media (max-width: 640px) {
+  .is-new-year .header-content {
+    gap: 0;
+  }
+  .is-new-year .header-photo {
+    margin: 2rem 0 1.4rem;
+  }
+  .is-new-year .header-photo::before {
+    width: 490px;
+    height: 245px;
+    clip-path: inset(0 0 23%);
+  }
+  .is-new-year .header-bg {
+    width: 100%;
+    -webkit-mask-image: linear-gradient(#000, transparent 60%);
+    mask-image: linear-gradient(#000, transparent 60%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .is-new-year .header-photo::before {
+    background: none;
+    width: 115%;
+    height: 115%;
+    border: 1px dashed var(--accent-light);
+    border-radius: 50%;
+    clip-path: none;
+  }
+}
+
+@media print {
+  .new-year, .is-new-year .header-photo::before {
+    display: none;
+  }
+}
+
 /* ---- Navigation ---- */
 .nav {
   background: var(--white);
@@ -573,7 +669,7 @@ body {
 .pub-list li {
   counter-increment: pub;
   position: relative;
-  padding: 0.8rem 0 0.8rem 2.5rem;
+  padding: 1rem 0 1rem 2.5rem;
   border-bottom: 1px solid var(--border);
   font-size: 0.9rem;
   line-height: 1.7;
@@ -584,25 +680,86 @@ body {
 }
 
 .pub-list li::before {
-  content: "[" counter(pub) "]";
+  content: counter(pub, decimal-leading-zero);
   position: absolute;
   left: 0;
+  top: 1.1rem;
+  font-variant-numeric: tabular-nums;
   font-weight: 600;
-  color: var(--accent);
+  color: #12766e;
   font-size: 0.85rem;
 }
 
-.pub-authors {
-  color: var(--text);
+.pub-title {
+  display: block;
+  color: var(--primary);
+  font-size: 1.1em;
+  font-weight: 600;
+  line-height: 1.5;
+  margin-bottom: 0.2rem;
 }
+
 .pub-authors u {
   font-weight: 600;
+  text-underline-offset: 0.18em;
 }
-.pub-title {
-  color: var(--primary);
+
+.pub-authors sup,
+.pub-note {
+  color: #126e67;
 }
+
+.pub-note {
+  display: inline-block;
+  font-size: 0.9em;
+  margin-inline-start: 0.3em;
+}
+
 .pub-venue {
-  color: var(--text-light);
+  display: block;
+  color: #485f73;
+  margin-top: 0.25rem;
+}
+
+.pub-links {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: 0.94em;
+}
+
+.pub-links a:not(:last-child) {
+  margin-right: 0.7rem;
+  max-width: calc(100% - 0.7rem);
+}
+
+.pub-citation,
+.pub-links a {
+  display: inline-block;
+  max-width: 100%;
+}
+
+.pub-links a {
+  color: #096b63;
+  overflow-wrap: anywhere;
+  text-underline-offset: 0.22em;
+  text-decoration-color: var(--accent-light);
+}
+
+.pub-links a:hover,
+.pub-links a:focus-visible {
+  color: var(--primary);
+  text-decoration-color: currentColor;
+}
+
+.pub-status {
+  display: inline-block;
+  padding: 0.05rem 0.5rem;
+  margin-right: 0.25rem;
+  background: #fff1d8;
+  color: #814400;
+  border-radius: 4px;
+  font-size: 0.9em;
+  font-weight: 600;
 }
 
 /* ---- Awards ---- */
@@ -886,7 +1043,7 @@ body {
 
   /* Publications */
   .pub-list li {
-    padding: 0.7rem 0 0.7rem 2rem;
+    padding: 1rem 0 1rem 2rem;
     font-size: 0.84rem;
   }
 

@@ -1,9 +1,13 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Xinjing Guo | Fudan University</title>
+    <link rel="canonical" href="https://xinjing-guo.cn/" />
+    <link rel="alternate" hreflang="en" href="https://xinjing-guo.cn/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://xinjing-guo.cn/zh.html" />
+    <link rel="alternate" hreflang="x-default" href="https://xinjing-guo.cn/" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Serif+SC:wght@400;600;700&display=swap"
@@ -11,14 +15,16 @@
     />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
     <link rel="stylesheet" href="style.css" />
+    <script src="new-year.js" defer></script>
   </head>
   <body>
     <!-- ========== Header ========== -->
     <header class="header">
-      <div class="header-bg"></div>
+      <div class="header-bg" aria-hidden="true"></div>
       <div class="header-content">
         <div class="header-text">
-          <h1 class="name">郭新敬 <span class="name-en">Xinjing Guo</span></h1>
+          <p class="new-year" hidden><span></span> Happy New Year</p>
+          <h1 class="name"><span lang="zh-CN">郭新敬</span> <span class="name-en">Xinjing Guo</span></h1>
           <p class="title">Ph.D. Candidate &middot; Integrated Circuit Science and Engineering</p>
           <p class="affiliation">Fudan University, Shanghai</p>
           <div class="contact-row">
@@ -32,7 +38,7 @@
               ><i class="fab fa-researchgate"></i> ResearchGate</a
             >
             <span class="sep">|</span>
-            <a href="zh.html"><i class="fas fa-language"></i> 中文</a>
+            <a href="zh.html" hreflang="zh-CN" lang="zh-CN"><i class="fas fa-language"></i> 中文</a>
           </div>
         </div>
         <div class="header-photo">
@@ -298,7 +304,7 @@
               A reliability simulation package built on the All-state Model. Links first-principles defect parameters to
               device &Delta;V<sub>th</sub> predictions across multiple scales.
             </p>
-            <a href="https://xinjing-guo.github.io/RASP/" target="_blank" class="software-link"
+            <a href="https://xinjing-guo.cn/RASP/" target="_blank" rel="noopener noreferrer" class="software-link"
               ><i class="fas fa-globe"></i> Documentation &amp; User Manual</a
             >
           </div>
@@ -342,38 +348,49 @@
 
       <!-- ========== Publications ========== -->
       <section id="publications" class="section">
-        <h2><i class="fas fa-book"></i> Selected Publications</h2>
+        <h2><i class="fas fa-book"></i> Selected Papers</h2>
         <ol class="pub-list">
           <li>
-            <span class="pub-authors"><u>Xinjing Guo</u>, Menglin Huang, Shiyou Chen.</span>
-            <span class="pub-title"
-              >"Si/SiO<sub>2</sub> MOSFET reliability physics: From four-state model to all-state model."</span
-            >
-            <span class="pub-venue"><strong>Physical Review Applied</strong> 24, 044040, 2025.</span>
+            <span class="pub-title" lang="en">RASP: Reliability ab initio simulation package of MOSFETs based on all-state model</span>
+            <span class="pub-authors"><u>Xinjing Guo</u>, Menglin Huang, Shiyou Chen</span>
+            <span class="pub-venue"><strong>Microelectronics Reliability</strong> <span class="pub-citation">187, 116340 (2026)</span></span>
+            <span class="pub-links">
+              <a href="https://doi.org/10.1016/j.microrel.2026.116340" target="_blank" rel="noopener noreferrer">DOI 10.1016/j.microrel.2026.116340</a>
+              <a href="https://arxiv.org/abs/2603.12042" target="_blank" rel="noopener noreferrer">arXiv 2603.12042</a>
+            </span>
           </li>
           <li>
-            <span class="pub-authors"><u>Xinjing Guo</u>, Menglin Huang, Shiyou Chen.</span>
-            <span class="pub-title"
-              >"RASP: Reliability ab initio simulation package of MOSFETs based on all-state model."</span
-            >
-            <span class="pub-venue"><strong>Microelectronics Reliability</strong> 187, 116340 (2026). <a href="https://doi.org/10.1016/j.microrel.2026.116340" target="_blank" rel="noopener noreferrer">DOI</a> · <a href="https://arxiv.org/abs/2603.12042" target="_blank" rel="noopener noreferrer">arXiv</a></span>
+            <span class="pub-title" lang="en">Machine learning interatomic potentials accelerate defect exploration in amorphous silica</span>
+            <span class="pub-authors">Xinpeng Li<sup>*</sup>, <u>Xinjing Guo</u><sup>*</sup>, Menglin Huang, Xin-Gao Gong, Shiyou Chen</span> <span class="pub-note">* Equal contribution</span>
+            <span class="pub-venue"><strong>Physical Review Materials</strong> <span class="pub-citation">10(1), 015003 (2026)</span></span>
+            <span class="pub-links">
+              <a href="https://doi.org/10.1103/597x-tzfd" target="_blank" rel="noopener noreferrer">DOI 10.1103/597x-tzfd</a>
+            </span>
           </li>
           <li>
-            <span class="pub-authors"><u>Xinjing Guo</u>, Menglin Huang, Shiyou Chen.</span>
-            <span class="pub-title">"An overlooked origin of NBTI in Si based MOSFETs."</span>
-            <span class="pub-venue"><strong>IEEE Electron Device Letters</strong>, Submitted.</span>
+            <span class="pub-title" lang="en">Si/SiO<sub>2</sub> MOSFET reliability physics: From four-state model to all-state model</span>
+            <span class="pub-authors"><u>Xinjing Guo</u>, Menglin Huang, Shiyou Chen</span>
+            <span class="pub-venue"><strong>Physical Review Applied</strong> <span class="pub-citation">24(4), 044040 (2025)</span></span>
+            <span class="pub-links">
+              <a href="https://doi.org/10.1103/4916-smn3" target="_blank" rel="noopener noreferrer">DOI 10.1103/4916-smn3</a>
+              <a href="https://arxiv.org/abs/2411.04823" target="_blank" rel="noopener noreferrer">arXiv 2411.04823</a>
+            </span>
           </li>
           <li>
-            <span class="pub-authors">Xinpeng Li*, <u>Xinjing Guo</u>*, et al.</span>
-            <span class="pub-title"
-              >"Machine learning interatomic potentials accelerate defect exploration in amorphous silica."</span
-            >
-            <span class="pub-venue"><strong>Physical Review Materials</strong>, 2025.</span>
+            <span class="pub-title" lang="en">DASP: Defect and Dopant ab-initio Simulation Package</span>
+            <span class="pub-authors">Menglin Huang, Zhengneng Zheng, Zhenxing Dai, <u>Xinjing Guo</u>, Shanshan Wang, Lilai Jiang, Jinchen Wei, Shiyou Chen</span>
+            <span class="pub-venue"><strong>Journal of Semiconductors</strong> <span class="pub-citation">43(4), 042101 (2022)</span></span>
+            <span class="pub-links">
+              <a href="https://doi.org/10.1088/1674-4926/43/4/042101" target="_blank" rel="noopener noreferrer">DOI 10.1088/1674-4926/43/4/042101</a>
+              <a href="https://arxiv.org/abs/2201.02079" target="_blank" rel="noopener noreferrer">arXiv 2201.02079</a>
+            </span>
           </li>
-          <li>
-            <span class="pub-authors">Menglin Huang, ..., <u>Xinjing Guo</u>, et al.</span>
-            <span class="pub-title">"DASP: Defect and Dopant Ab-Initio Simulation Package."</span>
-            <span class="pub-venue"><strong>Journal of Semiconductors</strong> 43, 042101, 2022.</span>
+          <li class="submitted">
+            <span class="pub-title" lang="en">An overlooked origin of NBTI in Si based MOSFETs</span>
+            <span class="pub-authors"><u>Xinjing Guo</u>, Menglin Huang, Shiyou Chen</span>
+            <span class="pub-venue">
+              <span class="pub-status">Submitted</span> <strong>IEEE Electron Device Letters</strong>
+            </span>
           </li>
         </ol>
       </section>
@@ -450,7 +467,7 @@
     </main>
 
     <footer class="footer">
-      <p>&copy; 2025 Xinjing Guo &middot; Fudan University &middot; Last updated April 2026</p>
+      <p>&copy; 2025&ndash;2026 Xinjing Guo &middot; Fudan University &middot; Last updated <time datetime="2026-12-30">30 December 2026</time></p>
     </footer>
   </body>
 </html>

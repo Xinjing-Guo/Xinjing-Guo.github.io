@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 320" fill="none">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .burst { animation: bloom 1.6s ease-out backwards }
+      .late { animation-delay: .55s }
+      .stars { animation: glint 1.7s ease-in-out 2 }
+      .pulse { animation: signal 2.4s ease-out both }
+    }
+    @keyframes bloom {
+      0% { opacity: 0; transform: scale(.14) }
+      55% { opacity: 1; transform: scale(1.06) }
+      100% { transform: scale(1) }
+    }
+    @keyframes glint { 50% { opacity: .25 } }
+    @keyframes signal {
+      from { stroke-dashoffset: 0; opacity: 0 }
+      20%, 70% { opacity: 1 }
+      to { stroke-dashoffset: -280; opacity: 0 }
+    }
+  </style>
+  <defs>
+    <path id="trace" d="M357 194h89l46-46h74l22-22h52"/>
+    <path id="star" d="M0-6Q.7-.7 5 0Q.7.7 0 6Q-.7.7-5 0Q-.7-.7 0-6" fill="currentColor"/>
+    <g id="ray" stroke="currentColor" stroke-linecap="round" stroke-width="1.65">
+      <path d="M0-10v-19m0-6v-5M4-15l4-14"/>
+      <circle cy="-46" r="1.4" fill="currentColor" stroke="none"/>
+    </g>
+    <g id="quarter">
+      <use xlink:href="#ray"/>
+      <use xlink:href="#ray" transform="rotate(30)"/>
+      <use xlink:href="#ray" transform="rotate(60)"/>
+    </g>
+    <g id="firework">
+      <use xlink:href="#star"/>
+      <use xlink:href="#quarter"/>
+      <use xlink:href="#quarter" transform="rotate(90)"/>
+      <use xlink:href="#quarter" transform="rotate(180)"/>
+      <use xlink:href="#quarter" transform="rotate(270)"/>
+    </g>
+  </defs>
+
+  <!-- The portrait sits over the center of the circuit. -->
+  <g stroke="#91ecda" stroke-width="1.1" opacity=".45">
+    <circle cx="320" cy="160" r="78" stroke-dasharray="1 5" stroke-linecap="round"/>
+    <path d="M241 160a79 79 0 0 1 79-79m79 79a79 79 0 0 1-79 79"/>
+    <path d="M391 130h51l28-28h53m-128 42h58l26-26h103l29-29h29M400 160h55l24-24h66"/>
+    <use xlink:href="#trace"/>
+    <path d="M377 210h74l46-46h96l13-13h34M395 225h83l29-29h57m-147 44h80l27-27h73l26-26h17"/>
+    <path d="M320 240v16l31 31v33m-47-82v23l-19 19v40M254 203h-20l-17 17h-28"/>
+    <circle cx="526" cy="102" r="3"/><circle cx="548" cy="136" r="3"/>
+    <circle cx="567" cy="196" r="3"/><circle cx="186" cy="220" r="3"/>
+  </g>
+  <use class="pulse" xlink:href="#trace" stroke="#ffdf9d" stroke-width="2" stroke-dasharray="30 320" opacity="0"/>
+
+  <g color="#ffda8e" transform="translate(418 78) rotate(9)">
+    <g class="burst"><use xlink:href="#firework"/></g>
+  </g>
+  <g color="#88eada" transform="translate(222 109) scale(.65)">
+    <g class="burst late"><use xlink:href="#firework"/></g>
+  </g>
+  <g class="stars" color="#fff1cd">
+    <use xlink:href="#star" x="364" y="53"/>
+    <use xlink:href="#star" x="444" y="178"/>
+    <use xlink:href="#star" x="232" y="174"/>
+    <use xlink:href="#star" x="279" y="65"/>
+    <circle cx="201" cy="156" r="1.5" fill="currentColor"/>
+    <circle cx="389" cy="236" r="1.5" fill="currentColor"/>
+    <circle cx="481" cy="76" r="1.5" fill="currentColor"/>
+    <circle cx="316" cy="40" r="1.5" fill="currentColor"/>
+  </g>
+</svg>
